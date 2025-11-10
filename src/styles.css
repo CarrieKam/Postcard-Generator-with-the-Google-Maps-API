@@ -1,0 +1,16 @@
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+
+#container{
+  display:flex;
+  height:100%;
+}
+
+#left-side{ flex:1 }
+#right-side{ width:400px; padding:20px; box-sizing:border-box; background:#f8f9fa }
+
+#search_box{ margin-bottom: 16px }
+
+#submit_button{ margin-left:8px }
